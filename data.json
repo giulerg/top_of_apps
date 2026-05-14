@@ -1,0 +1,2633 @@
+{
+    "free": [
+        {
+            "os": "ios",
+            "publisher_id": 1497663561,
+            "publisher_name": "Bytedance Pte. Ltd",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 11000000,
+                "downloads_rounded": 11,
+                "prefix": null,
+                "string": "11m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 48000000,
+                "revenue_rounded": 48,
+                "string": "$48m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/9f/4c/c19f4c99-e012-63ec-72a2-d3f3397e5827/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/150x150bb.jpg",
+            "rank": 1,
+            "previous_rank": 1,
+            "app_id": 1500855883,
+            "show_to_bot": true,
+            "name": "CapCut: Photo & Video Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.62382,
+            "rating_count": 1107697,
+            "app_overview_url": "https://app.sensortower.com/overview/1500855883?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1619331387,
+            "publisher_name": "HUBX",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 2000000,
+                "revenue_rounded": 2,
+                "string": "$2m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/68/da/6768dacc-ad69-0b6c-c2a8-26c3e6e22225/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/150x150bb.jpg",
+            "rank": 2,
+            "previous_rank": 2,
+            "app_id": 6478868302,
+            "show_to_bot": true,
+            "name": "AI Video - AI Video Generator",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.57324,
+            "rating_count": 13886,
+            "app_overview_url": "https://app.sensortower.com/overview/6478868302?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 389801255,
+            "publisher_name": "Instagram, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 7000000,
+                "downloads_rounded": 7,
+                "prefix": null,
+                "string": "7m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 1000000,
+                "revenue_rounded": 1,
+                "string": "$1m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/2e/a9/cc2ea9a4-1c31-7fda-4ce4-fb67e8bebbc2/Prod-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 3,
+            "previous_rank": 3,
+            "app_id": 389801252,
+            "show_to_bot": true,
+            "name": "Instagram",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.69067,
+            "rating_count": 29031535,
+            "app_overview_url": "https://app.sensortower.com/overview/389801252?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 897446218,
+            "publisher_name": "Canva",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 6000000,
+                "downloads_rounded": 6,
+                "prefix": null,
+                "string": "6m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 33000000,
+                "revenue_rounded": 33,
+                "string": "$33m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/14/95/d51495fa-9906-26ac-3799-cefd2412da5b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/150x150bb.jpg",
+            "rank": 4,
+            "previous_rank": 5,
+            "app_id": 897446215,
+            "show_to_bot": true,
+            "name": "Canva: AI Video & Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.87699,
+            "rating_count": 3347892,
+            "app_overview_url": "https://app.sensortower.com/overview/897446215?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 281956209,
+            "publisher_name": "Google",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 7000000,
+                "downloads_rounded": 7,
+                "prefix": null,
+                "string": "7m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 190000000,
+                "revenue_rounded": 190,
+                "string": "$190m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/df/0d/63df0da5-1a6c-53c9-56ee-e4cd9b2bd54a/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/150x150bb.jpg",
+            "rank": 5,
+            "previous_rank": 4,
+            "app_id": 544007664,
+            "show_to_bot": true,
+            "name": "YouTube",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.67312,
+            "rating_count": 47167015,
+            "app_overview_url": "https://app.sensortower.com/overview/544007664?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1794958302,
+            "publisher_name": "NANONOBLE PTE. LTD.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 400000,
+                "downloads_rounded": 400,
+                "prefix": null,
+                "string": "400k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 400000,
+                "revenue_rounded": 400,
+                "string": "$400k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/90/76/2f9076c1-9915-69fe-f068-284c07456d25/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 6,
+            "previous_rank": 8,
+            "app_id": 6741675037,
+            "show_to_bot": false,
+            "name": "Hailuo Al: Image&Video Maker",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.71597,
+            "rating_count": 10851,
+            "app_overview_url": "https://app.sensortower.com/overview/6741675037?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 446889612,
+            "publisher_name": "Snap, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 5000000,
+                "downloads_rounded": 5,
+                "prefix": null,
+                "string": "5m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 71000000,
+                "revenue_rounded": 71,
+                "string": "$71m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/89/d7/3a89d72c-63fe-8dab-9c4a-278580a8a918/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 7,
+            "previous_rank": 6,
+            "app_id": 447188370,
+            "show_to_bot": true,
+            "name": "Snapchat",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.50352,
+            "rating_count": 5775308,
+            "app_overview_url": "https://app.sensortower.com/overview/447188370?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 281956209,
+            "publisher_name": "Google",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 3000000,
+                "downloads_rounded": 3,
+                "prefix": null,
+                "string": "3m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 5000000,
+                "revenue_rounded": 5,
+                "string": "$5m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/da/ee/8fdaeee7-4ad0-f51c-4d63-8284920f2416/Photos-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220-0.png/150x150bb.jpg",
+            "rank": 8,
+            "previous_rank": 7,
+            "app_id": 962194608,
+            "show_to_bot": true,
+            "name": "Google Photos: Backup & Edit",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.82039,
+            "rating_count": 1293223,
+            "app_overview_url": "https://app.sensortower.com/overview/962194608?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 389801255,
+            "publisher_name": "Instagram, Inc.",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 4000000,
+                "downloads_rounded": 4,
+                "prefix": null,
+                "string": "4m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/1b/68/271b68cb-923b-f5e4-0f02-6f30decce984/Prod-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 9,
+            "previous_rank": 9,
+            "app_id": 6738967378,
+            "show_to_bot": false,
+            "name": "Edits: Video Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.76958,
+            "rating_count": 53234,
+            "app_overview_url": "https://app.sensortower.com/overview/6738967378?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1448990199,
+            "publisher_name": "Lyrebird Studio",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 200000,
+                "downloads_rounded": 200,
+                "prefix": null,
+                "string": "200k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 300000,
+                "revenue_rounded": 300,
+                "string": "$300k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/28/4f/c2284fa9-de69-4be2-e535-5901fd72d9ed/AppIcon-0-0-1x_U007ephone-0-1-0-0-0-GLES2_U002c0-85-220.jpeg/150x150bb.jpg",
+            "rank": 10,
+            "previous_rank": 11,
+            "app_id": 1530776865,
+            "show_to_bot": true,
+            "name": "FaceLab: Face Age, Hair Filter",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.59478,
+            "rating_count": 49270,
+            "app_overview_url": "https://app.sensortower.com/overview/1530776865?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1751929562,
+            "publisher_name": "Glam Labs, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 100000,
+                "downloads_rounded": 100,
+                "prefix": null,
+                "string": "100k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 1000000,
+                "revenue_rounded": 1000,
+                "string": "$1000k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/53/ed/3953ed35-063b-c391-cd97-41cb638aa0e3/AppIcon-0-1x_U007epad-0-0-0-1-0-0-85-220-0.png/150x150bb.jpg",
+            "rank": 11,
+            "previous_rank": 10,
+            "app_id": 1545593132,
+            "show_to_bot": true,
+            "name": "Glam AI: Video & Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.46586,
+            "rating_count": 29170,
+            "app_overview_url": "https://app.sensortower.com/overview/1545593132?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1780258920,
+            "publisher_name": "Zoombo Technology Limited",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 20000,
+                "downloads_rounded": 20,
+                "prefix": null,
+                "string": "20k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/ce/7a/3cce7af3-9931-8f77-3beb-fddefb0ecee9/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 12,
+            "previous_rank": 12,
+            "app_id": 6739957316,
+            "show_to_bot": false,
+            "name": "Zoombo: Nano AI Studio",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.13157,
+            "rating_count": 38,
+            "app_overview_url": "https://app.sensortower.com/overview/6739957316?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1661481865,
+            "publisher_name": "Kick Streaming",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 1000000,
+                "revenue_rounded": 1,
+                "string": "$1m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/d6/b3/64d6b343-92a5-c7b8-94dc-8d5c78e90e75/AppIcon-0-0-1x_U007epad-0-1-85-220.png/150x150bb.jpg",
+            "rank": 13,
+            "previous_rank": 13,
+            "app_id": 6446202561,
+            "show_to_bot": true,
+            "name": "KICK - Live Streaming",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.63873,
+            "rating_count": 118829,
+            "app_overview_url": "https://app.sensortower.com/overview/6446202561?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 358612219,
+            "publisher_name": "Twitch Interactive, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 2000000,
+                "downloads_rounded": 2,
+                "prefix": null,
+                "string": "2m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 20000,
+                "revenue_rounded": 20,
+                "string": "$20k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/14/4e/6c144ec0-6ed0-a370-46fc-b170be369d27/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-0-0-85-220.png/150x150bb.jpg",
+            "rank": 14,
+            "previous_rank": 16,
+            "app_id": 460177396,
+            "show_to_bot": true,
+            "name": "Twitch: Live Streaming",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.71993,
+            "rating_count": 2700665,
+            "app_overview_url": "https://app.sensortower.com/overview/460177396?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1438779036,
+            "publisher_name": "Skylight Frame",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 100000,
+                "downloads_rounded": 100,
+                "prefix": null,
+                "string": "100k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 2000000,
+                "revenue_rounded": 2,
+                "string": "$2m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/92/0c/58920c3d-dc19-0994-c75a-4465d600a153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/150x150bb.jpg",
+            "rank": 15,
+            "previous_rank": 15,
+            "app_id": 1438779037,
+            "show_to_bot": true,
+            "name": "Skylight App",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.80611,
+            "rating_count": 45924,
+            "app_overview_url": "https://app.sensortower.com/overview/1438779037?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 587366038,
+            "publisher_name": "PicsArt, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 2000000,
+                "downloads_rounded": 2,
+                "prefix": null,
+                "string": "2m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 6000000,
+                "revenue_rounded": 6,
+                "string": "$6m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/84/23/d08423b1-d26d-327c-36ba-703c38687973/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 16,
+            "previous_rank": 18,
+            "app_id": 587366035,
+            "show_to_bot": true,
+            "name": "Picsart AI Photo Editor, Video",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.66765,
+            "rating_count": 1190723,
+            "app_overview_url": "https://app.sensortower.com/overview/587366035?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1681840603,
+            "publisher_name": "Spark Dynamic",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 400000,
+                "downloads_rounded": 400,
+                "prefix": null,
+                "string": "400k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 900000,
+                "revenue_rounded": 900,
+                "string": "$900k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/35/5a/c7355a9e-f05a-f4a3-6322-f1af59f529dc/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 17,
+            "previous_rank": 25,
+            "app_id": 6737417022,
+            "show_to_bot": true,
+            "name": "Pose: AI Photo Video Generator",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.66543,
+            "rating_count": 141376,
+            "app_overview_url": "https://app.sensortower.com/overview/6737417022?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 909140012,
+            "publisher_name": "Aura Home, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 100000,
+                "downloads_rounded": 100,
+                "prefix": null,
+                "string": "100k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/22/1f/16221f74-5c95-ea34-1883-db7aa78c86c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/150x150bb.jpg",
+            "rank": 18,
+            "previous_rank": 19,
+            "app_id": 990062908,
+            "show_to_bot": false,
+            "name": "Aura Frames",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.83955,
+            "rating_count": 25038,
+            "app_overview_url": "https://app.sensortower.com/overview/990062908?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1590841932,
+            "publisher_name": "SCALEUP YAZILIM HIZMETLERI",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 50000,
+                "downloads_rounded": 50,
+                "prefix": null,
+                "string": "50k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 500000,
+                "revenue_rounded": 500,
+                "string": "$500k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/e4/9f/f2e49fa5-0ed0-9732-8d31-694c4a3603f8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/150x150bb.jpg",
+            "rank": 19,
+            "previous_rank": 17,
+            "app_id": 1658822260,
+            "show_to_bot": true,
+            "name": "Momo: AI Photo & Video Maker",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.49906,
+            "rating_count": 76266,
+            "app_overview_url": "https://app.sensortower.com/overview/1658822260?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1180445870,
+            "publisher_name": "Khanh Thong Le",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/21/66/c72166d7-aa30-01f9-551f-4fb33c6f4aa9/AppIconFilmee-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 20,
+            "previous_rank": 14,
+            "app_id": 6761045712,
+            "show_to_bot": false,
+            "name": "Filmee: Retro Camera & Filters",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 1.0,
+            "rating_count": 1,
+            "app_overview_url": "https://app.sensortower.com/overview/6761045712?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1092180607,
+            "publisher_name": "Cantina, Inc",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 100000,
+                "downloads_rounded": 100,
+                "prefix": null,
+                "string": "100k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/1f/07/b71f0713-c131-7630-17ac-c599443b475d/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 21,
+            "previous_rank": 23,
+            "app_id": 1018368216,
+            "show_to_bot": true,
+            "name": "Cantina: AI Video & Characters",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.7424,
+            "rating_count": 29647,
+            "app_overview_url": "https://app.sensortower.com/overview/1018368216?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 281956209,
+            "publisher_name": "Google",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/ab/61/fbab6182-2596-ff0e-85b9-36dfb1990df7/logo_youtube_studio_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/150x150bb.jpg",
+            "rank": 22,
+            "previous_rank": 26,
+            "app_id": 888530356,
+            "show_to_bot": true,
+            "name": "YouTube Studio",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.05159,
+            "rating_count": 24983,
+            "app_overview_url": "https://app.sensortower.com/overview/888530356?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1322881000,
+            "publisher_name": "TikTok Ltd.",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/aa/2b/caaa2b8a-1e0e-93fd-5311-cfdb167bb7e0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 23,
+            "previous_rank": 22,
+            "app_id": 6478151677,
+            "show_to_bot": true,
+            "name": "TikTok Studio",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.83254,
+            "rating_count": 32259,
+            "app_overview_url": "https://app.sensortower.com/overview/6478151677?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 331646274,
+            "publisher_name": "Adobe Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 5000000,
+                "revenue_rounded": 5,
+                "string": "$5m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/b4/d2/98b4d22c-147d-d017-9863-c7be31a6aac7/AppIcon-0-1x_U007ephone-0-1-0-0-85-220-0.png/150x150bb.jpg",
+            "rank": 24,
+            "previous_rank": 24,
+            "app_id": 878783582,
+            "show_to_bot": true,
+            "name": "Lightroom: AI Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.77562,
+            "rating_count": 334499,
+            "app_overview_url": "https://app.sensortower.com/overview/878783582?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1497663561,
+            "publisher_name": "Bytedance Pte. Ltd",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 3000000,
+                "downloads_rounded": 3,
+                "prefix": null,
+                "string": "3m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 600000,
+                "revenue_rounded": 600,
+                "string": "$600k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/ad/11/31ad118a-da3a-8d63-857a-73dd38ac495a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/150x150bb.jpg",
+            "rank": 25,
+            "previous_rank": 20,
+            "app_id": 1644042837,
+            "show_to_bot": true,
+            "name": "Hypic - Photo Editor & AI Art",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.68741,
+            "rating_count": 16488,
+            "app_overview_url": "https://app.sensortower.com/overview/1644042837?country=US"
+        }
+    ],
+    "grossing": [
+        {
+            "os": "ios",
+            "publisher_id": 281956209,
+            "publisher_name": "Google",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 7000000,
+                "downloads_rounded": 7,
+                "prefix": null,
+                "string": "7m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 190000000,
+                "revenue_rounded": 190,
+                "string": "$190m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/df/0d/63df0da5-1a6c-53c9-56ee-e4cd9b2bd54a/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/150x150bb.jpg",
+            "rank": 1,
+            "previous_rank": 1,
+            "app_id": 544007664,
+            "show_to_bot": true,
+            "name": "YouTube",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.67312,
+            "rating_count": 47167015,
+            "app_overview_url": "https://app.sensortower.com/overview/544007664?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 446889612,
+            "publisher_name": "Snap, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 5000000,
+                "downloads_rounded": 5,
+                "prefix": null,
+                "string": "5m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 71000000,
+                "revenue_rounded": 71,
+                "string": "$71m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/89/d7/3a89d72c-63fe-8dab-9c4a-278580a8a918/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 2,
+            "previous_rank": 2,
+            "app_id": 447188370,
+            "show_to_bot": true,
+            "name": "Snapchat",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.50352,
+            "rating_count": 5775308,
+            "app_overview_url": "https://app.sensortower.com/overview/447188370?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1497663561,
+            "publisher_name": "Bytedance Pte. Ltd",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 11000000,
+                "downloads_rounded": 11,
+                "prefix": null,
+                "string": "11m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 48000000,
+                "revenue_rounded": 48,
+                "string": "$48m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/9f/4c/c19f4c99-e012-63ec-72a2-d3f3397e5827/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/150x150bb.jpg",
+            "rank": 3,
+            "previous_rank": 3,
+            "app_id": 1500855883,
+            "show_to_bot": true,
+            "name": "CapCut: Photo & Video Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.62382,
+            "rating_count": 1107697,
+            "app_overview_url": "https://app.sensortower.com/overview/1500855883?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 897446218,
+            "publisher_name": "Canva",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 6000000,
+                "downloads_rounded": 6,
+                "prefix": null,
+                "string": "6m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 33000000,
+                "revenue_rounded": 33,
+                "string": "$33m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/14/95/d51495fa-9906-26ac-3799-cefd2412da5b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/150x150bb.jpg",
+            "rank": 4,
+            "previous_rank": 4,
+            "app_id": 897446215,
+            "show_to_bot": true,
+            "name": "Canva: AI Video & Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.87699,
+            "rating_count": 3347892,
+            "app_overview_url": "https://app.sensortower.com/overview/897446215?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 606310584,
+            "publisher_name": "Lightricks Ltd.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 700000,
+                "downloads_rounded": 700,
+                "prefix": null,
+                "string": "700k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 11000000,
+                "revenue_rounded": 11,
+                "string": "$11m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/2c/25/6a2c2506-5457-5b72-6c25-1732af5c2cc2/AppIconLiquidGlass-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 5,
+            "previous_rank": 5,
+            "app_id": 1149994032,
+            "show_to_bot": true,
+            "name": "Facetune: Photo & Video Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.61908,
+            "rating_count": 366650,
+            "app_overview_url": "https://app.sensortower.com/overview/1149994032?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1438779036,
+            "publisher_name": "Skylight Frame",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 100000,
+                "downloads_rounded": 100,
+                "prefix": null,
+                "string": "100k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 2000000,
+                "revenue_rounded": 2,
+                "string": "$2m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/92/0c/58920c3d-dc19-0994-c75a-4465d600a153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/150x150bb.jpg",
+            "rank": 6,
+            "previous_rank": 6,
+            "app_id": 1438779037,
+            "show_to_bot": true,
+            "name": "Skylight App",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.80611,
+            "rating_count": 45924,
+            "app_overview_url": "https://app.sensortower.com/overview/1438779037?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1561581171,
+            "publisher_name": "FaceApp Technology Limited",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 900000,
+                "downloads_rounded": 900,
+                "prefix": null,
+                "string": "900k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 14000000,
+                "revenue_rounded": 14,
+                "string": "$14m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/e5/f8/a7e5f89c-4692-c502-b543-96768543953d/AppIcon-0-1x_U007epad-0-1-85-220-0.png/150x150bb.jpg",
+            "rank": 7,
+            "previous_rank": 7,
+            "app_id": 1180884341,
+            "show_to_bot": true,
+            "name": "FaceApp: Perfect Face Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.72834,
+            "rating_count": 1750980,
+            "app_overview_url": "https://app.sensortower.com/overview/1180884341?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 331646274,
+            "publisher_name": "Adobe Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 5000000,
+                "revenue_rounded": 5,
+                "string": "$5m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/b4/d2/98b4d22c-147d-d017-9863-c7be31a6aac7/AppIcon-0-1x_U007ephone-0-1-0-0-85-220-0.png/150x150bb.jpg",
+            "rank": 8,
+            "previous_rank": 9,
+            "app_id": 878783582,
+            "show_to_bot": true,
+            "name": "Lightroom: AI Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.77562,
+            "rating_count": 334499,
+            "app_overview_url": "https://app.sensortower.com/overview/878783582?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 587366038,
+            "publisher_name": "PicsArt, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 2000000,
+                "downloads_rounded": 2,
+                "prefix": null,
+                "string": "2m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 6000000,
+                "revenue_rounded": 6,
+                "string": "$6m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/84/23/d08423b1-d26d-327c-36ba-703c38687973/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 9,
+            "previous_rank": 8,
+            "app_id": 587366035,
+            "show_to_bot": true,
+            "name": "Picsart AI Photo Editor, Video",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.66765,
+            "rating_count": 1190723,
+            "app_overview_url": "https://app.sensortower.com/overview/587366035?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 281956209,
+            "publisher_name": "Google",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 3000000,
+                "downloads_rounded": 3,
+                "prefix": null,
+                "string": "3m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 5000000,
+                "revenue_rounded": 5,
+                "string": "$5m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/da/ee/8fdaeee7-4ad0-f51c-4d63-8284920f2416/Photos-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220-0.png/150x150bb.jpg",
+            "rank": 10,
+            "previous_rank": 11,
+            "app_id": 962194608,
+            "show_to_bot": true,
+            "name": "Google Photos: Backup & Edit",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.82039,
+            "rating_count": 1293223,
+            "app_overview_url": "https://app.sensortower.com/overview/962194608?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1280299077,
+            "publisher_name": "Bending Spoons Apps ApS",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 200000,
+                "downloads_rounded": 200,
+                "prefix": null,
+                "string": "200k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 3000000,
+                "revenue_rounded": 3,
+                "string": "$3m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/c6/4c/97c64c9b-eca1-aea3-57b8-69ef56757b14/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 11,
+            "previous_rank": 12,
+            "app_id": 409838725,
+            "show_to_bot": true,
+            "name": "Splice - Video Editor & Maker",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.5976,
+            "rating_count": 421834,
+            "app_overview_url": "https://app.sensortower.com/overview/409838725?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1833881740,
+            "publisher_name": "DEEP FLOW SOFTWARE SERVICES",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 400000,
+                "downloads_rounded": 400,
+                "prefix": null,
+                "string": "400k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 2000000,
+                "revenue_rounded": 2,
+                "string": "$2m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/09/da/0409da34-8000-4e94-d67c-f9eabae0571f/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 12,
+            "previous_rank": 15,
+            "app_id": 6466298983,
+            "show_to_bot": true,
+            "name": "Retake AI Face & Selfie Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.61517,
+            "rating_count": 47784,
+            "app_overview_url": "https://app.sensortower.com/overview/6466298983?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1533253001,
+            "publisher_name": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 500000,
+                "downloads_rounded": 500,
+                "prefix": null,
+                "string": "500k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 3000000,
+                "revenue_rounded": 3,
+                "string": "$3m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/71/7d/70717d2d-dff0-6fce-cf9e-cf5192735c7b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/150x150bb.jpg",
+            "rank": 13,
+            "previous_rank": 13,
+            "app_id": 998411110,
+            "show_to_bot": true,
+            "name": "Airbrush: Face Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.79797,
+            "rating_count": 197556,
+            "app_overview_url": "https://app.sensortower.com/overview/998411110?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1280299077,
+            "publisher_name": "Bending Spoons Apps ApS",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 5000000,
+                "revenue_rounded": 5,
+                "string": "$5m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/d0/4f/62d04ff3-debd-07f2-1957-effaf43a99f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/150x150bb.jpg",
+            "rank": 14,
+            "previous_rank": 16,
+            "app_id": 1470373330,
+            "show_to_bot": true,
+            "name": "Remini - AI Photo Enhancer",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.62225,
+            "rating_count": 339832,
+            "app_overview_url": "https://app.sensortower.com/overview/1470373330?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1619331387,
+            "publisher_name": "HUBX",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 2000000,
+                "revenue_rounded": 2,
+                "string": "$2m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/68/da/6768dacc-ad69-0b6c-c2a8-26c3e6e22225/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/150x150bb.jpg",
+            "rank": 15,
+            "previous_rank": 10,
+            "app_id": 6478868302,
+            "show_to_bot": true,
+            "name": "AI Video - AI Video Generator",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.57324,
+            "rating_count": 13886,
+            "app_overview_url": "https://app.sensortower.com/overview/6478868302?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 513526768,
+            "publisher_name": "Visual Supply Company",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 400000,
+                "downloads_rounded": 400,
+                "prefix": null,
+                "string": "400k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 2000000,
+                "revenue_rounded": 2,
+                "string": "$2m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/a3/d8/9ea3d8f7-71cb-7c0c-6f8c-b77252fb8c63/app-icon-production-0-0-1x_U007epad-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 16,
+            "previous_rank": 14,
+            "app_id": 588013838,
+            "show_to_bot": true,
+            "name": "VSCO: Photo Editor & Presets",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.69331,
+            "rating_count": 274162,
+            "app_overview_url": "https://app.sensortower.com/overview/588013838?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1393061653,
+            "publisher_name": "Tezza App LLC",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 300000,
+                "downloads_rounded": 300,
+                "prefix": null,
+                "string": "300k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 1000000,
+                "revenue_rounded": 1,
+                "string": "$1m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/5b/b5/135bb593-9a90-f749-f173-284029f98ac5/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 17,
+            "previous_rank": 20,
+            "app_id": 1393061654,
+            "show_to_bot": true,
+            "name": "Tezza: Aesthetic Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.74575,
+            "rating_count": 45183,
+            "app_overview_url": "https://app.sensortower.com/overview/1393061654?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1131060116,
+            "publisher_name": "Appostrophe AB",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 1000000,
+                "revenue_rounded": 1,
+                "string": "$1m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/11/b7081184-12c8-c329-934e-60808bdad3f0/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 18,
+            "previous_rank": 19,
+            "app_id": 1289057196,
+            "show_to_bot": true,
+            "name": "SCRL: Photo Collage Maker",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.83481,
+            "rating_count": 104950,
+            "app_overview_url": "https://app.sensortower.com/overview/1289057196?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1477313433,
+            "publisher_name": "Photoroom",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000000,
+                "downloads_rounded": 1,
+                "prefix": null,
+                "string": "1m",
+                "units": "m"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 3000000,
+                "revenue_rounded": 3,
+                "string": "$3m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/3f/1e/1d3f1e39-07ae-654b-d04c-9eccf2312f82/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 19,
+            "previous_rank": 17,
+            "app_id": 1455009060,
+            "show_to_bot": true,
+            "name": "Photoroom: AI Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.82728,
+            "rating_count": 221273,
+            "app_overview_url": "https://app.sensortower.com/overview/1455009060?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 297606954,
+            "publisher_name": "AMZN Mobile LLC",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 600000,
+                "downloads_rounded": 600,
+                "prefix": null,
+                "string": "600k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 1000000,
+                "revenue_rounded": 1,
+                "string": "$1m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/d1/d1/2cd1d1da-4ee9-37a4-2eff-9e818ab73b20/AppIconRelease-0-1x_U007emarketing-0-8-0-85-220-0.png/150x150bb.jpg",
+            "rank": 20,
+            "previous_rank": 18,
+            "app_id": 621574163,
+            "show_to_bot": true,
+            "name": "Amazon Photos: Photo & Video",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.80557,
+            "rating_count": 219595,
+            "app_overview_url": "https://app.sensortower.com/overview/621574163?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 381057842,
+            "publisher_name": "Cardinal Blue",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 300000,
+                "downloads_rounded": 300,
+                "prefix": null,
+                "string": "300k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 1000000,
+                "revenue_rounded": 1,
+                "string": "$1m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/a1/cb/c4a1cbe3-457e-0885-12b2-55b45de2051f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 21,
+            "previous_rank": 21,
+            "app_id": 448639966,
+            "show_to_bot": true,
+            "name": "PicCollage: Magic Photo Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.79492,
+            "rating_count": 1809480,
+            "app_overview_url": "https://app.sensortower.com/overview/448639966?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 561350523,
+            "publisher_name": "GoPro, Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 200000,
+                "downloads_rounded": 200,
+                "prefix": null,
+                "string": "200k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 2000000,
+                "revenue_rounded": 2,
+                "string": "$2m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/1b/22/b61b22d8-da46-0c65-382a-a4664737b536/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/150x150bb.jpg",
+            "rank": 22,
+            "previous_rank": 22,
+            "app_id": 561350520,
+            "show_to_bot": true,
+            "name": "GoPro Quik",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.78083,
+            "rating_count": 829269,
+            "app_overview_url": "https://app.sensortower.com/overview/561350520?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1482449724,
+            "publisher_name": "Prequel Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 600000,
+                "downloads_rounded": 600,
+                "prefix": null,
+                "string": "600k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 2000000,
+                "revenue_rounded": 2,
+                "string": "$2m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/65/9e/63659e49-e7de-93c8-82c2-1263f2a4a96a/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/150x150bb.jpg",
+            "rank": 23,
+            "previous_rank": 24,
+            "app_id": 1325756279,
+            "show_to_bot": true,
+            "name": "Prequel: Photo & Video Editor",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.74343,
+            "rating_count": 333491,
+            "app_overview_url": "https://app.sensortower.com/overview/1325756279?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1585824877,
+            "publisher_name": "Video editor & maker app",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 300000,
+                "downloads_rounded": 300,
+                "prefix": null,
+                "string": "300k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 1000000,
+                "revenue_rounded": 1,
+                "string": "$1m",
+                "units": "m"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/8b/d7/498bd745-11fb-e55e-512a-f74e3d6fd867/AppIcon-Default-0-0-1x_U007emarketing-0-11-0-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 24,
+            "previous_rank": 26,
+            "app_id": 1585824635,
+            "show_to_bot": true,
+            "name": "Video Up! Video Editor & Maker",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.57665,
+            "rating_count": 91780,
+            "app_overview_url": "https://app.sensortower.com/overview/1585824635?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1681840603,
+            "publisher_name": "Spark Dynamic",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 400000,
+                "downloads_rounded": 400,
+                "prefix": null,
+                "string": "400k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 900000,
+                "revenue_rounded": 900,
+                "string": "$900k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/35/5a/c7355a9e-f05a-f4a3-6322-f1af59f529dc/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 25,
+            "previous_rank": 23,
+            "app_id": 6737417022,
+            "show_to_bot": true,
+            "name": "Pose: AI Photo Video Generator",
+            "price": {
+                "currency": "USD",
+                "value": 0,
+                "string_value": "$0.00",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.66543,
+            "rating_count": 141376,
+            "app_overview_url": "https://app.sensortower.com/overview/6737417022?country=US"
+        }
+    ],
+    "paid": [
+        {
+            "os": "ios",
+            "publisher_id": 927098907,
+            "publisher_name": "Moment Inc.",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 10000,
+                "revenue_rounded": 10,
+                "string": "$10k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/1c/42/8d1c4268-85b7-512b-8748-dfa2345cce13/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/150x150bb.jpg",
+            "rank": 1,
+            "previous_rank": 1,
+            "app_id": 6748837351,
+            "show_to_bot": false,
+            "name": "Moment Pro Camera II",
+            "price": {
+                "currency": "USD",
+                "value": 999,
+                "string_value": "$9.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.26549,
+            "rating_count": 226,
+            "app_overview_url": "https://app.sensortower.com/overview/6748837351?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 596026808,
+            "publisher_name": "PhotoPills S.L.",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 40000,
+                "revenue_rounded": 40,
+                "string": "$40k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/60/70/5e60703c-75ac-14d2-ec12-bf81cee85008/Photopills-liquid-glass-logo-0-1x_U007epad-0-1-0-0-85-220-0.png/150x150bb.jpg",
+            "rank": 2,
+            "previous_rank": 2,
+            "app_id": 596026805,
+            "show_to_bot": false,
+            "name": "PhotoPills",
+            "price": {
+                "currency": "USD",
+                "value": 1099,
+                "string_value": "$10.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.70314,
+            "rating_count": 1499,
+            "app_overview_url": "https://app.sensortower.com/overview/596026805?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 927098907,
+            "publisher_name": "Moment Inc.",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/77/aa/bf77aa0f-d640-07fd-e2d4-b553ff0623d9/Community1-1x_U007epad-0-1-0-85-220-0.png/150x150bb.jpg",
+            "rank": 3,
+            "previous_rank": 4,
+            "app_id": 927098908,
+            "show_to_bot": false,
+            "name": "Pro Camera by Moment",
+            "price": {
+                "currency": "USD",
+                "value": 499,
+                "string_value": "$4.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.5755,
+            "rating_count": 9218,
+            "app_overview_url": "https://app.sensortower.com/overview/927098908?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 578971109,
+            "publisher_name": "David Quiles",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/e1/29/b6e12939-2b49-d198-d460-46c2250268aa/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/150x150bb.jpg",
+            "rank": 4,
+            "previous_rank": 9,
+            "app_id": 583922375,
+            "show_to_bot": false,
+            "name": "myLightMeter PRO",
+            "price": {
+                "currency": "USD",
+                "value": 399,
+                "string_value": "$3.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.782,
+            "rating_count": 1023,
+            "app_overview_url": "https://app.sensortower.com/overview/583922375?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 388444973,
+            "publisher_name": "CATEATER, LLC",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 20000,
+                "revenue_rounded": 20,
+                "string": "$20k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/c7/9b/edc79bbf-387d-688e-d5b2-a65d46e18aad/Stop_Motion_Studio_Pro_AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 5,
+            "previous_rank": 5,
+            "app_id": 640564761,
+            "show_to_bot": false,
+            "name": "Stop Motion Studio Pro",
+            "price": {
+                "currency": "USD",
+                "value": 599,
+                "string_value": "$5.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.74029,
+            "rating_count": 13026,
+            "app_overview_url": "https://app.sensortower.com/overview/640564761?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1783198959,
+            "publisher_name": "TKNYE",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 10000,
+                "revenue_rounded": 10,
+                "string": "$10k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/96/ed/f796edff-8bd1-c85d-5221-c49079b83c74/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/150x150bb.jpg",
+            "rank": 6,
+            "previous_rank": 3,
+            "app_id": 6738967033,
+            "show_to_bot": false,
+            "name": "CineTemp",
+            "price": {
+                "currency": "USD",
+                "value": 1999,
+                "string_value": "$19.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.86364,
+            "rating_count": 22,
+            "app_overview_url": "https://app.sensortower.com/overview/6738967033?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1804158489,
+            "publisher_name": "RTD",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/12/99/7d/12997dc1-dbd5-71eb-6d9a-d970d951ba61/AppIcon-1x_U007emarketing-0-7-0-85-220.png/150x150bb.jpg",
+            "rank": 7,
+            "previous_rank": 6,
+            "app_id": 754105884,
+            "show_to_bot": false,
+            "name": "NightCap Camera",
+            "price": {
+                "currency": "USD",
+                "value": 299,
+                "string_value": "$2.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.36292,
+            "rating_count": 2918,
+            "app_overview_url": "https://app.sensortower.com/overview/754105884?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 920136490,
+            "publisher_name": "Luma Touch LLC",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 100000,
+                "revenue_rounded": 100,
+                "string": "$100k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/45/39/a64539ec-1521-9f96-fcd0-c7ac15a753ec/LumaFusionComposerIcon-0-1x_U007epad-0-1-0-0-85-220-0.png/150x150bb.jpg",
+            "rank": 8,
+            "previous_rank": 12,
+            "app_id": 1062022008,
+            "show_to_bot": true,
+            "name": "LumaFusion",
+            "price": {
+                "currency": "USD",
+                "value": 2999,
+                "string_value": "$29.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.7508,
+            "rating_count": 24575,
+            "app_overview_url": "https://app.sensortower.com/overview/1062022008?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 927098907,
+            "publisher_name": "Moment Inc.",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/ec/85/9eec855d-3804-e38e-3e6f-98ef4c332239/mzabit.9356521158291894195.png/1024x1024bb.png",
+            "rank": 9,
+            "previous_rank": 10,
+            "app_id": 1852968538,
+            "show_to_bot": true,
+            "name": "Moment Pro Camera Bundle",
+            "price": {
+                "currency": "USD",
+                "value": 1199,
+                "string_value": "$11.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 0.0,
+            "rating_count": 0,
+            "app_overview_url": "https://apps.apple.com/US/app-bundle/id1852968538"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 894811759,
+            "publisher_name": "PromptSmart",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 30000,
+                "revenue_rounded": 30,
+                "string": "$30k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/ad/e1/e5ade1ac-498d-b41d-e437-208bc424f0be/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/150x150bb.jpg",
+            "rank": 10,
+            "previous_rank": 11,
+            "app_id": 894811756,
+            "show_to_bot": false,
+            "name": "PromptSmart Pro - Teleprompter",
+            "price": {
+                "currency": "USD",
+                "value": 2999,
+                "string_value": "$29.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.59476,
+            "rating_count": 10979,
+            "app_overview_url": "https://app.sensortower.com/overview/894811756?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 503806808,
+            "publisher_name": "Tinkerworks Apps",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 7000,
+                "revenue_rounded": 7,
+                "string": "$7k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/77/9f/17779ff4-daef-0f70-b509-92a5a80a1b72/AppIcon-2-0-0-1x_U007emarketing-0-11-0-85-220.png/150x150bb.jpg",
+            "rank": 11,
+            "previous_rank": 13,
+            "app_id": 730712409,
+            "show_to_bot": false,
+            "name": "ProCam - Pro Camera",
+            "price": {
+                "currency": "USD",
+                "value": 999,
+                "string_value": "$9.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.612,
+            "rating_count": 34925,
+            "app_overview_url": "https://app.sensortower.com/overview/730712409?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 424537553,
+            "publisher_name": "Clafou Ltd",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/e0/f4/53e0f448-db2b-2782-2593-379c10343712/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/150x150bb.jpg",
+            "rank": 12,
+            "previous_rank": 7,
+            "app_id": 949490225,
+            "show_to_bot": false,
+            "name": "Print to Size",
+            "price": {
+                "currency": "USD",
+                "value": 299,
+                "string_value": "$2.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.85647,
+            "rating_count": 18999,
+            "app_overview_url": "https://app.sensortower.com/overview/949490225?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 464591028,
+            "publisher_name": "Rarevision",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/48/33/244833ea-83a1-0973-5e84-4d376875386e/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/150x150bb.jpg",
+            "rank": 13,
+            "previous_rank": 14,
+            "app_id": 679454835,
+            "show_to_bot": false,
+            "name": "Rarevision VHS: Retro Cam",
+            "price": {
+                "currency": "USD",
+                "value": 599,
+                "string_value": "$5.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.66432,
+            "rating_count": 6709,
+            "app_overview_url": "https://app.sensortower.com/overview/679454835?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 562575890,
+            "publisher_name": "Raja V",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/17/fe/1f17fe82-d482-8928-7e43-7d7d21bc1ccc/lumy_v1-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 14,
+            "previous_rank": 8,
+            "app_id": 908905093,
+            "show_to_bot": false,
+            "name": "Lumy",
+            "price": {
+                "currency": "USD",
+                "value": 699,
+                "string_value": "$6.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.81063,
+            "rating_count": 2202,
+            "app_overview_url": "https://app.sensortower.com/overview/908905093?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 396072075,
+            "publisher_name": "Swishly inc",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/3a/72/5c3a7225-5322-5b26-d066-8acd8c510a44/AppIcon-pro-0-0-1x_U007epad-0-0-0-9-0-0-85-220.png/150x150bb.jpg",
+            "rank": 15,
+            "previous_rank": 17,
+            "app_id": 1453647914,
+            "show_to_bot": false,
+            "name": "iWebTV PRO",
+            "price": {
+                "currency": "USD",
+                "value": 699,
+                "string_value": "$6.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.72269,
+            "rating_count": 3790,
+            "app_overview_url": "https://app.sensortower.com/overview/1453647914?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 338236702,
+            "publisher_name": "Cogitap Software",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/67/b7/ac67b7ee-c27b-b6cd-d1f1-19cad428286f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/150x150bb.jpg",
+            "rank": 16,
+            "previous_rank": 15,
+            "app_id": 357404131,
+            "show_to_bot": false,
+            "name": "Slow Shutter Cam",
+            "price": {
+                "currency": "USD",
+                "value": 299,
+                "string_value": "$2.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.61815,
+            "rating_count": 2755,
+            "app_overview_url": "https://app.sensortower.com/overview/357404131?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1637477427,
+            "publisher_name": "Seungyun Kim",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 10000,
+                "downloads_rounded": 10,
+                "prefix": null,
+                "string": "10k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 30000,
+                "revenue_rounded": 30,
+                "string": "$30k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/f4/f5/f1f4f5fa-1e62-cf56-509d-fb8e53c081f1/berryfilm-0-0-1x_U007ephone-0-1-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 17,
+            "previous_rank": 18,
+            "app_id": 6741474933,
+            "show_to_bot": false,
+            "name": "BerryFilm - Korean Style Cam",
+            "price": {
+                "currency": "USD",
+                "value": 199,
+                "string_value": "$1.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.94872,
+            "rating_count": 39,
+            "app_overview_url": "https://app.sensortower.com/overview/6741474933?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 793232743,
+            "publisher_name": "Cadrage GmbH",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 10000,
+                "revenue_rounded": 10,
+                "string": "$10k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/da/a1/b2daa154-7f9f-1e2a-4d8c-a6cc3f54b4f1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/150x150bb.jpg",
+            "rank": 18,
+            "previous_rank": 24,
+            "app_id": 793232740,
+            "show_to_bot": false,
+            "name": "Cadrage Director's Viewfinder",
+            "price": {
+                "currency": "USD",
+                "value": 1999,
+                "string_value": "$19.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.75072,
+            "rating_count": 345,
+            "app_overview_url": "https://app.sensortower.com/overview/793232740?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 885697371,
+            "publisher_name": "Lux Optics Incorporated",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/d6/00/09d60042-aecf-1033-0125-9f3e0ee762b8/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 19,
+            "previous_rank": 16,
+            "app_id": 6472380172,
+            "show_to_bot": false,
+            "name": "Kino - Pro Video Camera",
+            "price": {
+                "currency": "USD",
+                "value": 999,
+                "string_value": "$9.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.73332,
+            "rating_count": 1860,
+            "app_overview_url": "https://app.sensortower.com/overview/6472380172?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1648723381,
+            "publisher_name": "ARTTIC CO., LTD.",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 40000,
+                "revenue_rounded": 40,
+                "string": "$40k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/81/ae/3281ae58-1bcc-52b3-12a0-4467d04fa5f7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/150x150bb.jpg",
+            "rank": 20,
+            "previous_rank": 20,
+            "app_id": 6443723657,
+            "show_to_bot": false,
+            "name": "filmhwa - @hwa.min's filter",
+            "price": {
+                "currency": "USD",
+                "value": 299,
+                "string_value": "$2.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.69859,
+            "rating_count": 355,
+            "app_overview_url": "https://app.sensortower.com/overview/6443723657?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1450650397,
+            "publisher_name": "BeastGrip",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/37/d2/7537d279-0aef-b972-97c3-e6b7aa97a93a/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/150x150bb.jpg",
+            "rank": 21,
+            "previous_rank": 30,
+            "app_id": 1450650398,
+            "show_to_bot": false,
+            "name": "Beastcam - Pro Camera",
+            "price": {
+                "currency": "USD",
+                "value": 299,
+                "string_value": "$2.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 3.99479,
+            "rating_count": 192,
+            "app_overview_url": "https://app.sensortower.com/overview/1450650398?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1216484604,
+            "publisher_name": "Adam Fowler",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/31/4e/c2314e32-53e5-7c7e-86b3-99d6544a2bf6/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/150x150bb.jpg",
+            "rank": 22,
+            "previous_rank": 28,
+            "app_id": 1216484605,
+            "show_to_bot": false,
+            "name": "Viewfinder Preview",
+            "price": {
+                "currency": "USD",
+                "value": 499,
+                "string_value": "$4.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.71731,
+            "rating_count": 283,
+            "app_overview_url": "https://app.sensortower.com/overview/1216484605?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 315959079,
+            "publisher_name": "bigpantsgroup LLC",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/65/f3/8c65f362-5aec-c302-0c21-c8e7fa318545/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 23,
+            "previous_rank": 27,
+            "app_id": 1169086981,
+            "show_to_bot": false,
+            "name": "NotanIzer",
+            "price": {
+                "currency": "USD",
+                "value": 199,
+                "string_value": "$1.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.34737,
+            "rating_count": 95,
+            "app_overview_url": "https://app.sensortower.com/overview/1169086981?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 525176878,
+            "publisher_name": "Adam Ratana",
+            "in_app_purchases": false,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "$",
+                "revenue": 5000,
+                "revenue_rounded": 5,
+                "string": "$5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/91/c5/4c91c58d-7d15-f40c-9920-6a83e4953750/sunsurveyor-0-0-1x_U007epad-0-1-85-220.png/150x150bb.jpg",
+            "rank": 24,
+            "previous_rank": 31,
+            "app_id": 525176875,
+            "show_to_bot": false,
+            "name": "Sun Surveyor (Sun & Moon)",
+            "price": {
+                "currency": "USD",
+                "value": 999,
+                "string_value": "$9.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.787,
+            "rating_count": 277,
+            "app_overview_url": "https://app.sensortower.com/overview/525176875?country=US"
+        },
+        {
+            "os": "ios",
+            "publisher_id": 1453844207,
+            "publisher_name": "Pankaj Goswami",
+            "in_app_purchases": true,
+            "humanized_worldwide_last_month_downloads": {
+                "downloads": 1000,
+                "downloads_rounded": 5,
+                "prefix": "< ",
+                "string": "< 5k",
+                "units": "k"
+            },
+            "humanized_worldwide_last_month_revenue": {
+                "prefix": "< $",
+                "revenue": 1000,
+                "revenue_rounded": 5,
+                "string": "< $5k",
+                "units": "k"
+            },
+            "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/12/63/9c126346-04da-2868-05d6-38a3a5186c65/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/150x150bb.jpg",
+            "rank": 25,
+            "previous_rank": 21,
+            "app_id": 1304177471,
+            "show_to_bot": false,
+            "name": "Superimpose X",
+            "price": {
+                "currency": "USD",
+                "value": 499,
+                "string_value": "$4.99",
+                "subunit_to_unit": 100
+            },
+            "rating": 4.7009,
+            "rating_count": 2989,
+            "app_overview_url": "https://app.sensortower.com/overview/1304177471?country=US"
+        }
+    ]
+}
